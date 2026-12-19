@@ -14,7 +14,7 @@ Patch Cord is free. If you find it useful, you can [support it on Ko-fi](https:/
 
 - Needs macOS 14 (Sonoma) or later.
 - Download `Patch-Cord-mac-<version>.zip`, unzip it, and move **Patch Cord.app** to Applications.
-- The app is signed only ad hoc, so macOS may say it's from an unidentified developer. Right-click (or Control-click) the app, choose **Open**, then **Open** again, or go to System Settings ▸ Privacy & Security and click **Open Anyway**.
+- The app is signed with an Apple Developer ID and notarized by Apple, so it opens with a double-click. macOS may ask you to confirm it was downloaded from the internet: click **Open**.
 - The first time you connect, macOS asks for **Local Network** access. Click **Allow**, or Patch Cord can't reach the Videohub.
 
 ## Using Patch Cord
