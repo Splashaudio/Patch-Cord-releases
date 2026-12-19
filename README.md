@@ -24,6 +24,8 @@ Patch Cord is free. If you find it useful, you can [support it on Ko-fi](https:/
 - The app isn't code-signed yet, so Windows SmartScreen may say it protected your PC. Click **More info**, then **Run anyway**.
 - Settings (recent Videohubs, open windows and their positions, colours) are saved in `%APPDATA%\Patch Cord`.
 
+![Patch Cord for Windows connected to a 20x20 Videohub](screenshots/windows-main-window.png)
+
 ## Using Patch Cord
 
 1. Type your Videohub's IP address (for example `192.168.1.50`) and click **Connect**. Patch Cord talks to the Videohub on TCP port 9990.
