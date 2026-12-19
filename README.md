@@ -1,8 +1,8 @@
 # Patch Cord
 
-Patch Cord is a Mac app for routing video on a Blackmagic Videohub. Connect to a Videohub on your network, drag from an input to an output to patch it, and see every route at a glance. Rename inputs and outputs, colour them, and undo or redo changes.
+Patch Cord is a Mac and Windows app for routing video on a Blackmagic Videohub. Connect to a Videohub on your network, drag from an input to an output to patch it, and see every route at a glance. Rename inputs and outputs, colour them, and undo or redo changes.
 
-**Download the Mac version from [Releases](../../releases/latest).**
+**Download the Mac or Windows version from [Releases](../../releases/latest).**
 
 Patch Cord is free. If you find it useful, you can [support it on Ko-fi](https://ko-fi.com/adamd9922).
 
@@ -16,6 +16,13 @@ Patch Cord is free. If you find it useful, you can [support it on Ko-fi](https:/
 - Download `Patch-Cord-mac-<version>.zip`, unzip it, and move **Patch Cord.app** to Applications.
 - The app is signed with an Apple Developer ID and notarized by Apple, so it opens with a double-click. macOS may ask you to confirm it was downloaded from the internet: click **Open**.
 - The first time you connect, macOS asks for **Local Network** access. Click **Allow**, or Patch Cord can't reach the Videohub.
+
+## Windows
+
+- Needs 64-bit Windows 10 or 11. Nothing else to install.
+- Download `Patch-Cord-windows-<version>.zip`, unzip it, and run **Patch Cord.exe**. You can keep it anywhere.
+- The app isn't code-signed yet, so Windows SmartScreen may say it protected your PC. Click **More info**, then **Run anyway**.
+- Settings (recent Videohubs, open windows and their positions, colours) are saved in `%APPDATA%\Patch Cord`.
 
 ## Using Patch Cord
 
