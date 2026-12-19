@@ -26,6 +26,13 @@ Patch Cord is free. If you find it useful, you can [support it on Ko-fi](https:/
 
 ![Patch Cord for Windows connected to a 20x20 Videohub](screenshots/windows-main-window.png)
 
+## Windows
+
+- Needs Windows 10 or 11 (64-bit). Nothing else to install.
+- Download `Patch-Cord-windows-<version>.zip`, extract it (right-click the zip, choose **Extract All**), and run **Patch Cord.exe**.
+- If Windows SmartScreen warns about an unknown publisher, click **More info** ▸ **Run anyway**.
+- The first time you connect, Windows may ask to allow network access. Click **Allow**.
+
 ## Using Patch Cord
 
 1. Type your Videohub's IP address (for example `192.168.1.50`) and click **Connect**. Patch Cord talks to the Videohub on TCP port 9990.
