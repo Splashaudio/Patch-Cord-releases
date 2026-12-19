@@ -2,7 +2,8 @@
   "version": "1.0",
   "notes": "First release.",
   "download": {
-    "mac": "https://github.com/Splashaudio/Patch-Cord-releases/releases/download/v1.0/Patch-Cord-mac-1.0.zip"
+    "mac": "https://github.com/Splashaudio/Patch-Cord-releases/releases/download/v1.0/Patch-Cord-mac-1.0.zip",
+    "windows": "https://github.com/Splashaudio/Patch-Cord-releases/releases/download/v1.0/Patch-Cord-windows-1.0.zip"
   },
   "page": "https://github.com/Splashaudio/Patch-Cord-releases/releases/latest"
 }
