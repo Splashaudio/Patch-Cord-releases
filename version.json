@@ -2,8 +2,8 @@
   "version": "1.1",
   "notes": "Snapshots and salvos with preview, and patch locks.",
   "download": {
-    "mac": "https://github.com/Splashaudio/Patch-Cord-releases/releases/download/v1.1/Patch-Cord-mac-1.1.zip",
-    "windows": "https://github.com/Splashaudio/Patch-Cord-releases/releases/download/v1.1/Patch-Cord-windows-1.1.zip"
+    "mac": "https://www.splashaudio.co.nz/downloads#patchcord",
+    "windows": "https://www.splashaudio.co.nz/downloads#patchcord"
   },
-  "page": "https://github.com/Splashaudio/Patch-Cord-releases/releases/latest"
+  "page": "https://www.splashaudio.co.nz/downloads#patchcord"
 }
