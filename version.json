@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "notes": "Snapshots and salvos with preview, and patch locks.",
+  "version": "1.3",
+  "notes": "Save and open whole patches with a preview, find Videohubs on the network, search, salvo hotkeys and remote control.",
   "download": {
     "mac": "https://www.splashaudio.co.nz/downloads#patchcord",
     "windows": "https://www.splashaudio.co.nz/downloads#patchcord"
