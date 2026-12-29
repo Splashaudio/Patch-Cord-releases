@@ -4,7 +4,7 @@ Patch Cord is a Mac and Windows app for routing video on a Blackmagic Videohub. 
 
 **Download the Mac or Windows version from [Releases](../../releases/latest).**
 
-No Videohub to hand? [Videohub Test Server](https://github.com/Splashaudio/Videohub-Test-Server-releases) is a pretend one for macOS and Windows.
+No Videohub to hand? [VideoHub Simulator](https://github.com/Splashaudio/VideoHub-Simulator-releases) is a pretend one for macOS and Windows.
 
 Patch Cord is free. If you find it useful, you can [support it on Ko-fi](https://ko-fi.com/adamd9922).
 
