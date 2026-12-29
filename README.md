@@ -45,6 +45,17 @@ Use the stack icon in the toolbar.
 - **New salvo** lets you draw just the wires you want, then **Save as salvo**. Nothing is sent to the router while you build one.
 - Picking a snapshot or salvo shows a **preview**: the wires it would change are dashed and nothing is sent until you click **Apply**. **Cancel** discards the preview, and Apply can be undone.
 - Snapshots and salvos store routes only, not labels or colours, and are saved per Videohub on your computer.
+- Give a salvo a hotkey (⌘1 to ⌘9 on Mac, Ctrl+1 to Ctrl+9 on Windows). While the window is armed the key fires it; otherwise it opens the preview.
+
+### Patch files
+
+**Save patch** keeps names, colours, routes, snapshots and salvos in a `.patchcord` file that opens on Mac or Windows. **Open patch** shows a preview, and nothing changes until you click **Apply**. Routes, names and colours can be undone; added snapshots and salvos can't.
+
+### More
+
+- Find Videohubs on your network from the toolbar, and search inputs and outputs by name or number.
+- Export and import names and colours as CSV.
+- Control an armed window by OSC, or by serial commands over TCP or UDP.
 
 ## Updates
 
