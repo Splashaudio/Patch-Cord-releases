@@ -57,6 +57,15 @@ Use the stack icon in the toolbar.
 - Export and import names and colours as CSV.
 - Control an armed window by OSC, or by serial commands over TCP or UDP.
 
+## Bitfocus Companion
+
+Fire salvos from a Stream Deck with the Companion module. It needs Companion 5.0 or later.
+
+1. Download [`splashaudio-patchcord-1.1.0.tgz`](https://github.com/Splashaudio/Patch-Cord-releases/releases/download/v1.3.1/splashaudio-patchcord-1.1.0.tgz).
+2. In Companion, choose **Import module package** and pick the file.
+3. In Patch Cord, turn on **Allow serial commands** with protocol **TCP**, then **Arm** the window.
+4. In the module's settings, enter the address of the computer running Patch Cord and the serial port (53536 unless you changed it).
+
 ## Updates
 
 Patch Cord checks this repository once a day for a newer version and shows a strip in the window when there is one. The only thing it sends is its own version number. You can also check by hand from the window footer.
